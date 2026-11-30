@@ -1,0 +1,143 @@
+export interface Dictionary {
+  nav: {
+    blog: string;
+    projects: string;
+    resume: string;
+    contact: string;
+    author: string;
+    toggleTheme: string;
+    toggleMenu: string;
+    language: string;
+  };
+  footer: {
+    blog: string;
+    projects: string;
+    resume: string;
+    contact: string;
+    rss: string;
+  };
+  home: {
+    availableDefault: string;
+    readBlog: string;
+    viewProjects: string;
+    resumeCv: string;
+    contact: string;
+    latestWriting: string;
+    allArticles: string;
+    noPosts: string;
+    selectedProjects: string;
+    allProjects: string;
+    noProjects: string;
+    technicalStack: string;
+    fullResume: string;
+    stayUpdated: string;
+    stayUpdatedDesc: string;
+    minShort: string;
+  };
+  blog: {
+    title: string;
+    subtitle: string;
+    searchPlaceholder: string;
+    all: string;
+    noPosts: string;
+    minRead: string;
+    views: string;
+    previous: string;
+    next: string;
+    pageOf: string;
+    backToBlog: string;
+    contents: string;
+  };
+  blogInteractions: {
+    likes: string;
+    share: string;
+    linkCopied: string;
+    comments: string;
+    leaveComment: string;
+    yourName: string;
+    emailOptional: string;
+    writeThoughts: string;
+    postComment: string;
+    submitting: string;
+    commentSuccess: string;
+    commentError: string;
+  };
+  projects: {
+    title: string;
+    subtitle: string;
+    noProjects: string;
+    live: string;
+    code: string;
+    allProjects: string;
+    liveDemo: string;
+    sourceCode: string;
+    keyHighlights: string;
+    overview: string;
+    techStack: string;
+    gallery: string;
+    statusCompleted: string;
+    statusInProgress: string;
+    statusArchived: string;
+  };
+  resume: {
+    title: string;
+    downloadPdf: string;
+    summary: string;
+    experience: string;
+    noExperience: string;
+    present: string;
+    skills: string;
+    education: string;
+    certifications: string;
+    verifyCredential: string;
+  };
+  contact: {
+    title: string;
+    subtitle: string;
+    emailLabel: string;
+    locationLabel: string;
+    newsletterTitle: string;
+    newsletterDesc: string;
+    name: string;
+    namePlaceholder: string;
+    email: string;
+    emailPlaceholder: string;
+    subject: string;
+    subjectPlaceholder: string;
+    company: string;
+    companyPlaceholder: string;
+    phone: string;
+    phonePlaceholder: string;
+    budget: string;
+    budgetPlaceholder: string;
+    message: string;
+    messagePlaceholder: string;
+    send: string;
+    sending: string;
+    sentSuccess: string;
+    sentError: string;
+  };
+  newsletter: {
+    placeholder: string;
+    ariaLabel: string;
+    subscribe: string;
+    joining: string;
+    success: string;
+    error: string;
+  };
+  blockRenderer: {
+    copy: string;
+    copied: string;
+  };
+  translation: {
+    translateTo: string;
+    translating: string;
+    translatedTo: string;
+    showOriginal: string;
+    translateBtn: string;
+    autoTranslate: string;
+    translationError: string;
+    retry: string;
+    searchLanguage: string;
+  };
+}
